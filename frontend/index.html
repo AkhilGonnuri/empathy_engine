@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Empathy Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+    
+    <div class="container">
+        <div class="glass-card">
+            <header>
+                <h1>Empathy Engine</h1>
+                <p>Type a sentence, and hear the AI express it with genuine emotion.</p>
+            </header>
+
+            <main>
+                <div class="input-group">
+                    <textarea id="textInput" placeholder="Enter your text here... e.g. 'This is the best day of my life!'" rows="4"></textarea>
+                </div>
+                
+                <button id="generateBtn" class="primary-btn">
+                    <span class="btn-text">Generate Voice</span>
+                    <div class="loader hidden"></div>
+                </button>
+
+                <div id="resultBox" class="result-box hidden">
+                    <div class="emotion-tags">
+                        <span class="label">Detected Emotion:</span>
+                        <div class="badge-group">
+                            <span id="emotionBadge" class="badge emotion">Neutral</span>
+                            <span id="intensityBadge" class="badge intensity">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <audio id="audioPlayer" class="hidden" controls controlsList="nodownload"></audio>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
